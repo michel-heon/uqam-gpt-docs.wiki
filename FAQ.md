@@ -71,7 +71,7 @@ Réponses aux questions les plus courantes sur UQAM-GPT Postdoc
 
 **Durée de conservation** : 90 jours, puis suppression automatique.
 
-[En savoir plus](Politique-de-Confidentialite.md)
+[En savoir plus](Politique-de-Confidentialite)
 
 ---
 
@@ -144,7 +144,7 @@ Le bot N'A PAS accès à :
 - Mentionnez le bot : `@UQAM-GPT Postdoc Votre question`
 - Obligatoire pour que le bot réponde
 
-[Guide complet](Guide-Demarrage-Rapide.md)
+[Guide complet](Guide-Demarrage-Rapide)
 
 ---
 
@@ -279,7 +279,7 @@ Il ne peut pas :
 2. Attendez 2 minutes (peut être temporaire)
 3. Vérifiez votre connexion internet
 4. Redémarrez Teams
-5. Si > 10 minutes → [Contactez le support](Support.md)
+5. Si > 10 minutes → [Contactez le support](Support)
 
 [Guide Troubleshooting complet](Support.md#troubleshooting)
 
@@ -310,7 +310,7 @@ Envoyez à **Michel Héon** avec :
 **Responsable** : Michel Héon, Ph.D. (VRRCD)  
 **Délai réponse** : 5 jours ouvrables (demandes générales)
 
-[Page Support complète](Support.md)
+[Page Support complète](Support)
 
 ---
 
@@ -452,9 +452,9 @@ Créez une conversation ou un channel dédié par candidat pour garder l'histori
 ### Comment former mon équipe à utiliser le bot ?
 
 **Ressources disponibles** :
-1. [Guide de Démarrage Rapide](Guide-Demarrage-Rapide.md) - À partager
+1. [Guide de Démarrage Rapide](Guide-Demarrage-Rapide) - À partager
 2. Cette FAQ - Questions courantes
-3. [Page Support](Support.md) - Assistance technique
+3. [Page Support](Support) - Assistance technique
 
 **Suggestion** : Session de 30 minutes
 - 10 min : Présentation et démo
@@ -525,8 +525,8 @@ Toutes les suggestions sont examinées ! 🙏
 
 Si votre question n'apparaît pas dans cette FAQ :
 
-1. Consultez la [documentation complète](Home.md)
-2. Vérifiez la [page Support](Support.md)
+1. Consultez la [documentation complète](Home)
+2. Vérifiez la [page Support](Support)
 3. Contactez-nous : **Michel Héon**
 
 **Nous mettons à jour cette FAQ régulièrement** en fonction de vos questions !

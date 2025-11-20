@@ -234,14 +234,14 @@ Si la réponse semble coupée :
 - Dossiers candidatures individuelles
 - Conversations avec d'autres personnes
 
-[En savoir plus sur la Politique de Confidentialité](Politique-de-Confidentialite.md)
+[En savoir plus sur la Politique de Confidentialité](Politique-de-Confidentialite)
 
 ## Besoin d'Aide ?
 
 ### Documentation
 
-- **[FAQ - Questions Fréquentes](FAQ.md)** - Réponses rapides
-- **[Page Support](Support.md)** - Assistance technique
+- **[FAQ - Questions Fréquentes](FAQ)** - Réponses rapides
+- **[Page Support](Support)** - Assistance technique
 
 ### Contact Support
 
@@ -265,4 +265,4 @@ Maintenant que vous maîtrisez les bases :
 
 **Prêt à démarrer ?** Ouvrez Teams et tapez votre première question !
 
-**Questions ?** → [Page Support](Support.md) | **Problème ?** → Michel Héon
+**Questions ?** → [Page Support](Support) | **Problème ?** → Michel Héon

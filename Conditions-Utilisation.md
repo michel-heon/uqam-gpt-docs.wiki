@@ -135,7 +135,7 @@ Cette application est conforme aux lois suivantes :
 - **RGPD** (Union européenne) - Si applicable aux utilisateurs dans l'UE
 - **Microsoft Teams Store Policies** - Politiques de publication
 
-Pour plus de détails sur la protection des données, consultez notre [Politique de confidentialité](Politique-de-Confidentialite.md).
+Pour plus de détails sur la protection des données, consultez notre [Politique de confidentialité](Politique-de-Confidentialite).
 
 ## Juridiction et droit applicable
 
