@@ -345,7 +345,7 @@ Le support N'A PAS accès à :
 - Vos emails Outlook
 - Vos fichiers SharePoint
 
-[Politique de Confidentialité complète](Politique-de-Confidentialite)
+[Politique de Confidentialité complète](postdoc-Politique-de-Confidentialite)
 
 ### Signalement de Contenu Inapproprié
 
@@ -367,9 +367,9 @@ Si le bot génère un contenu :
 
 ### Documentation
 
-- [Guide de Démarrage Rapide](Guide-Demarrage-Rapide) - Installation et premiers pas
-- [FAQ - Questions Fréquentes](FAQ) - Réponses rapides
-- [Politique de Confidentialité](Politique-de-Confidentialite) - Protection données
+- [Guide de Démarrage Rapide](postdoc-Guide-Demarrage-Rapide) - Installation et premiers pas
+- [FAQ - Questions Fréquentes](postdoc-FAQ) - Réponses rapides
+- [Politique de Confidentialité](postdoc-Politique-de-Confidentialite) - Protection données
 
 ### Liens Externes
 
@@ -452,8 +452,8 @@ Priorité pour vous : [Basse / Moyenne / Élevée]
 
 Si votre problème n'est pas couvert dans cette page :
 
-1. Consultez la [FAQ](FAQ) - Questions fréquentes
-2. Vérifiez la [documentation complète](Home)
+1. Consultez la [FAQ](postdoc-FAQ) - Questions fréquentes
+2. Vérifiez la [documentation complète](postdoc-Home)
 3. Contactez-nous : **Michel Héon**
 
 **Nous nous engageons à répondre à toutes les demandes sous 5 jours ouvrables.**

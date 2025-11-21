@@ -234,14 +234,14 @@ Si la réponse semble coupée :
 - Dossiers candidatures individuelles
 - Conversations avec d'autres personnes
 
-[En savoir plus sur la Politique de Confidentialité](Politique-de-Confidentialite)
+[En savoir plus sur la Politique de Confidentialité](postdoc-Politique-de-Confidentialite)
 
 ## Besoin d'Aide ?
 
 ### Documentation
 
-- **[FAQ - Questions Fréquentes](FAQ)** - Réponses rapides
-- **[Page Support](Support)** - Assistance technique
+- **[FAQ - Questions Fréquentes](postdoc-FAQ)** - Réponses rapides
+- **[Page Support](postdoc-Support)** - Assistance technique
 
 ### Contact Support
 

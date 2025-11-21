@@ -16,18 +16,18 @@ UQAM-GPT Postdoc est un agent IA basé sur GPT-4.1 intégré à Microsoft Teams 
 
 ### Démarrer
 
-- **[Guide de Démarrage Rapide](Guide-Demarrage-Rapide)** - Installation et première utilisation
-- **[FAQ - Questions Fréquentes](FAQ)** - Réponses aux questions courantes
+- **[Guide de Démarrage Rapide](postdoc-Guide-Demarrage-Rapide)** - Installation et première utilisation
+- **[FAQ - Questions Fréquentes](postdoc-FAQ)** - Réponses aux questions courantes
 
 ### Support
 
-- **[Page Support](Support)** - Assistance technique et contact
-- **[Signalement de Problèmes](Signalement-Problemes)** - Comment signaler un contenu inapproprié
-- **[Troubleshooting](Support.md#troubleshooting)** - Résolution de problèmes courants
+- **[Page Support](postdoc-Support)** - Assistance technique et contact
+- **[Signalement de Problèmes](postdoc-Signalement-Problemes)** - Comment signaler un contenu inapproprié
+- **[Troubleshooting](postdoc-Support#troubleshooting)** - Résolution de problèmes courants
 
 ### Confidentialité & Légal
 
-- **[Politique de Confidentialité](Politique-de-Confidentialite)** - Protection de vos données (Loi 25 + PIPEDA)
+- **[Politique de Confidentialité](postdoc-Politique-de-Confidentialite)** - Protection de vos données (Loi 25 + PIPEDA)
 - **[Conditions d'Utilisation](https://creativecommons.org/licenses/by-nc-nd/4.0/)** - Creative Commons BY-NC-ND 4.0
 
 ## Fonctionnalités Principales
@@ -85,7 +85,7 @@ Utilisez le bouton **Signaler un problème** directement dans l'application Team
 - **Rétention** : 90 jours conversations, suppression automatique
 - **Aucune vente** : Vos données ne sont jamais partagées à des tiers commerciaux
 
-[En savoir plus sur notre Politique de Confidentialité](Politique-de-Confidentialite)
+[En savoir plus sur notre Politique de Confidentialité](postdoc-Politique-de-Confidentialite)
 
 ## Divulgation IA
 
@@ -123,4 +123,4 @@ Les réponses sont générées automatiquement et doivent être vérifiées pour
 
 ---
 
-**Besoin d'aide ?** Consultez la [page Support](Support) ou contactez Michel Héon
+**Besoin d'aide ?** Consultez la [page Support](postdoc-Support) ou contactez Michel Héon
