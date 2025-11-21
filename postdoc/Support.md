@@ -385,11 +385,11 @@ Vos retours nous aident à améliorer UQAM-GPT Postdoc !
 
 ### Types de Feedback Souhaités
 
-- 💡 Suggestions de fonctionnalités
+- Suggestions de fonctionnalités
 - Idées d'amélioration UX
 - Documentation manquante ou peu claire
 - Nouveaux cas d'usage
-- 🐛 Bugs non critiques
+- Bugs non critiques
 
 ### Envoyer un Feedback
 

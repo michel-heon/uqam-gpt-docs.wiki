@@ -2,9 +2,11 @@
 
 Bienvenue dans la documentation de l'écosystème **UQAM-GPT**, une suite d'agents IA conversationnels développés par l'Université du Québec à Montréal (UQAM) pour répondre aux besoins spécifiques de la communauté universitaire.
 
-## 📚 Projets Disponibles
+## Projets Disponibles
 
-### 🎓 [UQAM-GPT Postdoc](./postdoc/Home.md)
+### UQAM-GPT Postdoc
+
+[**Documentation complète**](postdoc-Home)
 
 Agent conversationnel dédié aux **programmes postdoctoraux** de l'UQAM.
 
@@ -13,11 +15,11 @@ Agent conversationnel dédié aux **programmes postdoctoraux** de l'UQAM.
 - **Technologie** : Azure OpenAI (GPT-4.1), Azure AI Search (RAG)
 - **Plateforme** : Microsoft Teams
 
-**📖 Documentation** : [Guide de démarrage](./postdoc/Guide-Demarrage-Rapide.md) | [FAQ](./postdoc/FAQ.md) | [Support](./postdoc/Support.md)
+**Liens rapides** : [Guide de démarrage](postdoc-Guide-Demarrage-Rapide) | [FAQ](postdoc-FAQ) | [Support](postdoc-Support)
 
 ---
 
-### 🔐 UQAM-GPT SeUQAM *(à venir)*
+### UQAM-GPT SeUQAM *(à venir)*
 
 Agent conversationnel pour le **Service des équipements** de l'UQAM.
 
@@ -25,11 +27,11 @@ Agent conversationnel pour le **Service des équipements** de l'UQAM.
 - **Fonctionnalités** : Gestion équipements, réservations, support technique
 - **Statut** : En planification
 
-**📖 Documentation** : *(en cours de rédaction)*
+**Documentation** : *(en cours de rédaction)*
 
 ---
 
-### 🔬 UQAM-GPT Laboratoire *(à venir)*
+### UQAM-GPT Laboratoire *(à venir)*
 
 Agent conversationnel pour la **gestion des laboratoires de recherche**.
 
@@ -37,11 +39,11 @@ Agent conversationnel pour la **gestion des laboratoires de recherche**.
 - **Fonctionnalités** : Gestion ressources, sécurité, protocoles
 - **Statut** : En planification
 
-**📖 Documentation** : *(en cours de rédaction)*
+**Documentation** : *(en cours de rédaction)*
 
 ---
 
-### 🛒 UQAM-GPT Approvisionnement *(à venir)*
+### UQAM-GPT Approvisionnement *(à venir)*
 
 Agent conversationnel pour le **Service des approvisionnements**.
 
@@ -49,11 +51,11 @@ Agent conversationnel pour le **Service des approvisionnements**.
 - **Fonctionnalités** : Demandes d'achat, suivi commandes, politiques
 - **Statut** : En planification
 
-**📖 Documentation** : *(en cours de rédaction)*
+**Documentation** : *(en cours de rédaction)*
 
 ---
 
-## 🏗️ Architecture Commune
+## Architecture Commune
 
 Tous les agents UQAM-GPT partagent une architecture technique similaire :
 
@@ -68,11 +70,11 @@ Tous les agents UQAM-GPT partagent une architecture technique similaire :
 
 ### Conformité et Sécurité
 
-- ✅ **Loi 25** (Québec) - Protection des renseignements personnels
-- ✅ **PIPEDA** (Canada) - Protection vie privée
-- ✅ **Microsoft Teams Store** - Politiques de certification
-- ✅ **ISO 27001** - Certification Azure
-- ✅ **Résidence des données** : 100% Canada
+- **Loi 25** (Québec) - Protection des renseignements personnels
+- **PIPEDA** (Canada) - Protection vie privée
+- **Microsoft Teams Store** - Politiques de certification
+- **ISO 27001** - Certification Azure
+- **Résidence des données** : 100% Canada
 
 ### Principes de Conception
 
@@ -82,7 +84,7 @@ Tous les agents UQAM-GPT partagent une architecture technique similaire :
 4. **Support bilingue** : Français (prioritaire) et anglais
 5. **Accessibilité** : Conformité WCAG 2.1
 
-## 🛠️ Technologies
+## Technologies
 
 | Composant | Technologie | Version |
 |-----------|-------------|---------|
@@ -93,14 +95,14 @@ Tous les agents UQAM-GPT partagent une architecture technique similaire :
 | Recherche | Azure AI Search | Latest |
 | Base de données | Azure Cosmos DB | Latest |
 
-## 👥 Équipe
+## Équipe
 
 **Éditeur** : Université du Québec à Montréal (UQAM)  
 **Vice-rectorat** : Recherche, Création et Diffusion (VRRCD)  
 **Coordonnateur technique** : Michel Héon, Ph.D.  
 **Contact** : Michel Héon
 
-## 📞 Support
+## Support
 
 Pour toute question ou assistance :
 
@@ -109,7 +111,7 @@ Pour toute question ou assistance :
 3. **Support technique** : Contacter l'équipe VRRCD via Michel Héon
 4. **Signalement de problèmes** : Utiliser le bouton "Signaler un problème" dans l'application
 
-## 🔗 Ressources Externes
+## Ressources Externes
 
 - [Microsoft Teams Platform](https://learn.microsoft.com/en-us/microsoftteams/platform/)
 - [Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
@@ -117,7 +119,7 @@ Pour toute question ou assistance :
 - [Loi 25 (Québec)](https://www.cai.gouv.qc.ca/loi-25/)
 - [PIPEDA (Canada)](https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-pipeda/)
 
-## 📜 Licences et Conditions
+## Licences et Conditions
 
 Chaque projet possède ses propres :
 

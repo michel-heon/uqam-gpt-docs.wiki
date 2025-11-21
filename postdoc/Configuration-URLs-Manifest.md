@@ -43,22 +43,22 @@ https://github.com/michel-heon/uqam-gpt-docs/wiki/<PageName>
 ```json
 "websiteUrl": "https://github.com/michel-heon/uqam-gpt-docs/wiki"
 ```
-- ✅ Pointe directement vers la documentation
-- ✅ Accessible publiquement
-- ✅ Maintenu par l'équipe projet
+- Pointe directement vers la documentation
+- Accessible publiquement
+- Maintenu par l'équipe projet
 
 **Option B - Page Home du wiki**
 ```json
 "websiteUrl": "https://github.com/michel-heon/uqam-gpt-docs/wiki/Home"
 ```
-- ✅ Identique à l'option A (redirection automatique)
+- Identique à l'option A (redirection automatique)
 
 **Option C - Site UQAM générique** (ACTUEL)
 ```json
 "websiteUrl": "https://uqam.ca"
 ```
-- ⚠️ Trop générique, ne pointe pas vers la documentation spécifique
-- ❌ Ne respecte pas l'esprit de la validation Teams Store
+- **Attention** : Trop générique, ne pointe pas vers la documentation spécifique
+- **Problème** : Ne respecte pas l'esprit de la validation Teams Store
 
 ### 2. privacyUrl - Politique de confidentialité
 
@@ -70,27 +70,27 @@ https://github.com/michel-heon/uqam-gpt-docs/wiki/<PageName>
 ```json
 "privacyUrl": "https://github.com/michel-heon/uqam-gpt-docs/wiki/Politique-de-Confidentialite"
 ```
-- ✅ Contenu complet et détaillé (463 lignes)
-- ✅ Conforme Loi 25, PIPEDA, RGPD
-- ✅ Spécifique à UQAM-GPT Postdoc
-- ✅ Accessible sans authentification
-- ✅ HTTPS obligatoire (✅ GitHub)
+- Contenu complet et détaillé (463 lignes)
+- Conforme Loi 25, PIPEDA, RGPD
+- Spécifique à UQAM-GPT Postdoc
+- Accessible sans authentification
+- HTTPS obligatoire (GitHub compatible)
 
 **Option B - Page UQAM générique** (ACTUEL)
 ```json
 "privacyUrl": "https://uqam.ca/siteweb/confidentialite"
 ```
-- ❌ Politique générale UQAM, pas spécifique à l'application
-- ❌ Ne mentionne pas Azure OpenAI, RAG, traitement IA
-- ❌ Peut échouer la validation Teams Store
+- **Problème** : Politique générale UQAM, pas spécifique à l'application
+- **Problème** : Ne mentionne pas Azure OpenAI, RAG, traitement IA
+- **Problème** : Peut échouer la validation Teams Store
 
 **Option C - URL UQAM personnalisée** (SI DISPONIBLE)
 ```json
 "privacyUrl": "https://recherche.uqam.ca/gpt-postdoc/confidentialite"
 ```
-- ✅ Domaine institutionnel
-- ⚠️ Nécessite hébergement sur serveur UQAM
-- ⚠️ Maintenance et mise à jour par services UQAM
+- Domaine institutionnel
+- **Attention** : Nécessite hébergement sur serveur UQAM
+- **Attention** : Maintenance et mise à jour par services UQAM
 
 ### 3. termsOfUseUrl - Conditions d'utilisation
 
@@ -102,29 +102,29 @@ https://github.com/michel-heon/uqam-gpt-docs/wiki/<PageName>
 ```json
 "termsOfUseUrl": "https://github.com/michel-heon/uqam-gpt-docs/wiki/Conditions-Utilisation"
 ```
-- ✅ Contenu complet et spécifique à l'application
-- ✅ Explique la licence CC BY-NC-ND 4.0 dans le contexte de l'app
-- ✅ Inclut garanties, responsabilités, usage commercial interdit
-- ✅ Mentionnent UQAM comme titulaire des droits
-- ✅ Contact et support spécifiques (Michel Héon)
+- Contenu complet et spécifique à l'application
+- Explique la licence CC BY-NC-ND 4.0 dans le contexte de l'app
+- Inclut garanties, responsabilités, usage commercial interdit
+- Mentionnent UQAM comme titulaire des droits
+- Contact et support spécifiques (Michel Héon)
 
 **Option B - Licence Creative Commons directe** (ACTUEL)
 ```json
 "termsOfUseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 ```
-- ⚠️ Licence générique CC, ne mentionne pas UQAM
-- ❌ Ne contient pas les conditions spécifiques à l'application
-- ❌ Pas de clause de non-garantie spécifique
-- ❌ Pas d'informations sur l'usage institutionnel acceptable
-- ⚠️ Peut être insuffisant pour validation Teams Store
+- **Attention** : Licence générique CC, ne mentionne pas UQAM
+- **Problème** : Ne contient pas les conditions spécifiques à l'application
+- **Problème** : Pas de clause de non-garantie spécifique
+- **Problème** : Pas d'informations sur l'usage institutionnel acceptable
+- **Attention** : Peut être insuffisant pour validation Teams Store
 
 **Option C - Combinaison** (COMPROMIS)
 ```json
 "termsOfUseUrl": "https://github.com/michel-heon/uqam-gpt-docs/wiki/Conditions-Utilisation"
 ```
 Puis dans Conditions-Utilisation.md, référence claire à CC BY-NC-ND 4.0
-- ✅ Meilleur des deux mondes
-- ✅ Contexte UQAM + licence standard
+- Meilleur des deux mondes
+- Contexte UQAM + licence standard
 
 ## Recommandations finales
 
@@ -144,7 +144,7 @@ Puis dans Conditions-Utilisation.md, référence claire à CC BY-NC-ND 4.0
 Avant de soumettre au Teams Store, vérifier :
 
 1. **Accessibilité publique** : Ouvrir chaque URL en navigation privée (sans authentification GitHub)
-2. **HTTPS** : Toutes les URLs doivent utiliser HTTPS (✅ GitHub le fait automatiquement)
+2. **HTTPS** : Toutes les URLs doivent utiliser HTTPS (GitHub le fait automatiquement)
 3. **Contenu approprié** : Pas de liens vers AppSource, marketplace, ou contenu commercial
 4. **Langue** : Français (primaire) avec traductions anglaises si nécessaire
 5. **Maintenance** : URLs stables, pas de redirections temporaires
@@ -234,13 +234,13 @@ Total : 7 fichiers, 2328 lignes, ~78K
 
 Cette configuration satisfait les exigences suivantes du Microsoft Teams Store :
 
-- ✅ **Privacy Policy URL** - Pointe vers documentation complète et spécifique
-- ✅ **Terms of Use URL** - Pointe vers conditions détaillées avec licence
-- ✅ **Website URL** - Pointe vers documentation utilisateur complète
-- ✅ **HTTPS obligatoire** - GitHub Wiki utilise HTTPS
-- ✅ **Accessibilité publique** - Aucune authentification requise
-- ✅ **Domaine approprié** - github.com acceptable pour documentation open-source
-- ✅ **Contenu conforme** - Pas de liens commerciaux ou AppSource
+- **Privacy Policy URL** - Pointe vers documentation complète et spécifique
+- **Terms of Use URL** - Pointe vers conditions détaillées avec licence
+- **Website URL** - Pointe vers documentation utilisateur complète
+- **HTTPS obligatoire** - GitHub Wiki utilise HTTPS
+- **Accessibilité publique** - Aucune authentification requise
+- **Domaine approprié** - github.com acceptable pour documentation open-source
+- **Contenu conforme** - Pas de liens commerciaux ou AppSource
 
 ## Alternatives futures
 
