@@ -1,126 +1,133 @@
-# UQAM-GPT Postdoc - Documentation
+# UQAM-GPT - Documentation Générale
 
-Bienvenue sur la documentation officielle de **UQAM-GPT Postdoc**, l'agent conversationnel intelligent pour l'assistance aux programmes postdoctoraux de l'UQAM.
+Bienvenue dans la documentation de l'écosystème **UQAM-GPT**, une suite d'agents IA conversationnels développés par l'Université du Québec à Montréal (UQAM) pour répondre aux besoins spécifiques de la communauté universitaire.
 
-## Qu'est-ce que UQAM-GPT Postdoc ?
+## 📚 Projets Disponibles
 
-UQAM-GPT Postdoc est un agent IA basé sur GPT-4o intégré à Microsoft Teams qui aide le personnel de l'UQAM à :
+### 🎓 [UQAM-GPT Postdoc](./postdoc/Home.md)
 
-- Répondre aux questions sur les programmes postdoctoraux
-- Rechercher dans la documentation UQAM
-- Fournir des informations sur l'admissibilité, le financement, les procédures
-- Citer ses sources avec références vérifiables
-- Maintenir l'historique conversationnel par contexte
+Agent conversationnel dédié aux **programmes postdoctoraux** de l'UQAM.
 
-## Documentation
+- **Public cible** : Chercheurs postdoctoraux, candidats, superviseurs
+- **Fonctionnalités** : Questions/réponses sur programmes, bourses, procédures
+- **Technologie** : Azure OpenAI (GPT-4.1), Azure AI Search (RAG)
+- **Plateforme** : Microsoft Teams
 
-### Démarrer
-
-- **[Guide de Démarrage Rapide](Guide-Demarrage-Rapide)** - Installation et première utilisation
-- **[FAQ - Questions Fréquentes](FAQ)** - Réponses aux questions courantes
-
-### Support
-
-- **[Page Support](Support)** - Assistance technique et contact
-- **[Signalement de Problèmes](Signalement-Problemes)** - Comment signaler un contenu inapproprié
-- **[Troubleshooting](Support.md#troubleshooting)** - Résolution de problèmes courants
-
-### Confidentialité & Légal
-
-- **[Politique de Confidentialité](Politique-de-Confidentialite)** - Protection de vos données (Loi 25 + PIPEDA)
-- **[Conditions d'Utilisation](https://creativecommons.org/licenses/by-nc-nd/4.0/)** - Creative Commons BY-NC-ND 4.0
-
-## Fonctionnalités Principales
-
-### Conversation Intelligente
-
-Posez vos questions en langage naturel. Le bot comprend le contexte et maintient l'historique de la conversation.
-
-**Exemple** :
-> **Vous** : Quelles sont les conditions d'admissibilité pour un postdoctorat ?  
-> **Bot** : [Réponse avec citations des sources UQAM]
-
-### Citations Vérifiables
-
-Chaque réponse inclut des références aux sources UQAM consultées.
-
-### Signalement
-
-Bouton intégré pour signaler tout contenu inapproprié ou problématique.
-
-## Périmètre d'Utilisation
-
-### Ce que le bot PEUT faire
-
-- Informations sur programmes postdoctoraux UQAM
-- Conditions d'admissibilité et financement
-- Procédures administratives
-- Recherche documentaire UQAM
-
-### Ce que le bot NE PEUT PAS faire
-
-- Décisions administratives officielles
-- Traitement de candidatures
-- Informations confidentielles personnelles
-- Conseils juridiques ou financiers personnalisés
-
-## Contact
-
-**Support Technique**  
-Contact : Michel Héon  
-Réponse sous 5 jours ouvrables
-
-**Organisation**  
-Vice-rectorat à la recherche, à la création et à la diffusion (VRRCD)  
-Université du Québec à Montréal (UQAM)
-
-**Signalement de Problème**  
-Utilisez le bouton **Signaler un problème** directement dans l'application Teams
-
-## Sécurité et Confidentialité
-
-- **Hébergement Canada** : Toutes les données au Canada (Toronto + Québec)
-- **Chiffrement** : TLS 1.3 en transit, AES-256 au repos
-- **Conformité** : Loi 25 (Québec), PIPEDA (Canada), ISO 27001
-- **Rétention** : 90 jours conversations, suppression automatique
-- **Aucune vente** : Vos données ne sont jamais partagées à des tiers commerciaux
-
-[En savoir plus sur notre Politique de Confidentialité](Politique-de-Confidentialite)
-
-## Divulgation IA
-
-**UQAM-GPT Postdoc utilise l'intelligence artificielle générative (GPT-4o d'Azure OpenAI).**
-
-Les réponses sont générées automatiquement et doivent être vérifiées pour les décisions importantes. Le bot cite ses sources pour faciliter la vérification.
-
-## Statistiques
-
-- **Modèle** : GPT-4o (Azure OpenAI)
-- **Sources** : Documentation UQAM indexée
-- **Disponibilité** : 24/7
-- **Langues** : Français (principal), Anglais
-- **Plateforme** : Microsoft Teams (Desktop, Web, Mobile)
-
-## Mises à Jour
-
-**Dernière mise à jour** : 2025-11-20
-
-**Version** : 1.0.0
-
-**Nouveautés** :
-
-- Bot Welcome Message
-- User Reporting Mechanism
-- Adaptive Card feedback
-- Streaming des réponses
-
-## Ressources Externes
-
-- [Microsoft Teams Store](https://teams.microsoft.com/l/app/TEAMS_APP_ID) - Installer l'application
-- [GitHub Repository](https://github.com/UQAM-RECHERCHE/uqam-gpt-postdoc-teams) - Code source
-- [UQAM Recherche](https://recherche.uqam.ca/) - Vice-rectorat à la recherche
-- [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service) - Technologie sous-jacente
+**📖 Documentation** : [Guide de démarrage](./postdoc/Guide-Demarrage-Rapide.md) | [FAQ](./postdoc/FAQ.md) | [Support](./postdoc/Support.md)
 
 ---
 
-**Besoin d'aide ?** Consultez la [page Support](Support) ou contactez Michel Héon
+### 🔐 UQAM-GPT SeUQAM *(à venir)*
+
+Agent conversationnel pour le **Service des équipements** de l'UQAM.
+
+- **Public cible** : Personnel UQAM, chercheurs, étudiants
+- **Fonctionnalités** : Gestion équipements, réservations, support technique
+- **Statut** : En planification
+
+**📖 Documentation** : *(en cours de rédaction)*
+
+---
+
+### 🔬 UQAM-GPT Laboratoire *(à venir)*
+
+Agent conversationnel pour la **gestion des laboratoires de recherche**.
+
+- **Public cible** : Responsables de laboratoires, techniciens, chercheurs
+- **Fonctionnalités** : Gestion ressources, sécurité, protocoles
+- **Statut** : En planification
+
+**📖 Documentation** : *(en cours de rédaction)*
+
+---
+
+### 🛒 UQAM-GPT Approvisionnement *(à venir)*
+
+Agent conversationnel pour le **Service des approvisionnements**.
+
+- **Public cible** : Personnel administratif, chercheurs, professeurs
+- **Fonctionnalités** : Demandes d'achat, suivi commandes, politiques
+- **Statut** : En planification
+
+**📖 Documentation** : *(en cours de rédaction)*
+
+---
+
+## 🏗️ Architecture Commune
+
+Tous les agents UQAM-GPT partagent une architecture technique similaire :
+
+### Infrastructure Azure
+
+- **Hébergement** : Azure Canada (Toronto & Québec)
+- **IA** : Azure OpenAI Service (GPT-4.1)
+- **Recherche** : Azure AI Search (RAG - Retrieval-Augmented Generation)
+- **Stockage** : Azure Cosmos DB (conversations)
+- **Sécurité** : Azure Key Vault, Microsoft Entra ID (AAD)
+- **Monitoring** : Application Insights
+
+### Conformité et Sécurité
+
+- ✅ **Loi 25** (Québec) - Protection des renseignements personnels
+- ✅ **PIPEDA** (Canada) - Protection vie privée
+- ✅ **Microsoft Teams Store** - Politiques de certification
+- ✅ **ISO 27001** - Certification Azure
+- ✅ **Résidence des données** : 100% Canada
+
+### Principes de Conception
+
+1. **Privacy by Design** : Protection des données dès la conception
+2. **Transparence IA** : Divulgation obligatoire de l'utilisation d'IA
+3. **Périmètre UQAM** : Restriction aux membres de l'organisation
+4. **Support bilingue** : Français (prioritaire) et anglais
+5. **Accessibilité** : Conformité WCAG 2.1
+
+## 🛠️ Technologies
+
+| Composant | Technologie | Version |
+|-----------|-------------|---------|
+| LLM | Azure OpenAI | GPT-4.1 |
+| Framework | Teams AI Library | 1.5.0 |
+| Runtime | Node.js | 20.x LTS |
+| Plateforme | Microsoft Teams | Latest |
+| Recherche | Azure AI Search | Latest |
+| Base de données | Azure Cosmos DB | Latest |
+
+## 👥 Équipe
+
+**Éditeur** : Université du Québec à Montréal (UQAM)  
+**Vice-rectorat** : Recherche, Création et Diffusion (VRRCD)  
+**Coordonnateur technique** : Michel Héon, Ph.D.  
+**Contact** : Michel Héon
+
+## 📞 Support
+
+Pour toute question ou assistance :
+
+1. **Consulter la documentation** du projet spécifique (voir liens ci-dessus)
+2. **FAQ** : Questions fréquemment posées par projet
+3. **Support technique** : Contacter l'équipe VRRCD via Michel Héon
+4. **Signalement de problèmes** : Utiliser le bouton "Signaler un problème" dans l'application
+
+## 🔗 Ressources Externes
+
+- [Microsoft Teams Platform](https://learn.microsoft.com/en-us/microsoftteams/platform/)
+- [Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+- [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/)
+- [Loi 25 (Québec)](https://www.cai.gouv.qc.ca/loi-25/)
+- [PIPEDA (Canada)](https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-pipeda/)
+
+## 📜 Licences et Conditions
+
+Chaque projet possède ses propres :
+
+- **Politique de confidentialité** : Traitement des données personnelles
+- **Conditions d'utilisation** : Règles d'usage de l'application
+- **Restrictions d'accès** : Périmètre organisationnel UQAM
+
+Consultez la documentation spécifique de chaque projet pour plus de détails.
+
+---
+
+**Dernière mise à jour** : 2025-11-21  
+**Version du wiki** : 1.0
